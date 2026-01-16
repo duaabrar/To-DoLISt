@@ -1,2 +1,30 @@
 let tasks = [];   // Array
 
+function menu() {
+  let choice = prompt(
+    "TO-DO LIST\n" +
+    "1. Add Task\n" +
+    "2. View Tasks\n" +
+    "3. Delete Task\n" +
+    "4. Exit\n\n" +
+    "Enter choice:"
+  ); 
+  try {
+    if (choice === "1") {
+      addTask();
+    } else if (choice === "2") {
+      viewTasks();
+    } else if (choice === "3") {
+      deleteTask();
+    } else if (choice === "4") {
+      alert("Exited To-Do List");
+    } else {
+      alert("Invalid option");
+      menu();
+    }
+  } catch (error) {
+    alert("Error occurred");
+    menu();
+  }
+}
+
