@@ -66,4 +66,7 @@ function deleteTask() {
   }
   menu();
 }
+// Start program
+menu();
+
 
