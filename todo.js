@@ -49,4 +49,21 @@ function viewTasks() {
   }
   menu();
 }
+function deleteTask() {
+  if (tasks.length === 0) {
+    alert("No tasks to delete");
+    menu();
+    return;
+  }
+ let num = prompt("Enter task number:");
+  let index = num - 1;
+
+  if (index >= 0 && index < tasks.length) {
+    tasks.splice(index, 1);
+    alert("Task deleted");
+  } else {
+    alert("Invalid task number");
+  }
+  menu();
+}
 
