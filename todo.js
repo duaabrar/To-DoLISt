@@ -27,4 +27,14 @@ function menu() {
     menu();
   }
 }
+function addTask() {
+  let task = prompt("Enter task:");
+  if (task === "" || task === null) {
+    alert("Task cannot be empty");
+  } else {
+    tasks.push(task);
+    alert("Task added");
+  }
+  menu();
+}
 
