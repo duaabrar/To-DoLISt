@@ -37,4 +37,16 @@ function addTask() {
   }
   menu();
 }
+function viewTasks() {
+  if (tasks.length === 0) {
+    alert("No tasks available");
+  } else {
+    let list = "Your Tasks:\n";
+    for (let i = 0; i < tasks.length; i++) {
+      list += (i + 1) + ". " + tasks[i] + "\n";
+    }
+    alert(list);
+  }
+  menu();
+}
 
