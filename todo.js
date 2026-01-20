@@ -68,5 +68,16 @@ function deleteTask() {
 }
 // Start program
 menu();
+const user = {
+  name: "Dua",
+  greet: function () {
+    setTimeout(function () {
+      console.log(this.name);
+    }.bind(this), 1000);
+  }
+};
+
+user.greet();
+
 
 
