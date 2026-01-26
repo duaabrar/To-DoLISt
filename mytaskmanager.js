@@ -23,11 +23,11 @@ function show(type) {
     if (type === "pending") list = tasks.filter(t => t.done === false);
     if (type === "completed") list = tasks.filter(t => t.done === true);
 
-    if (list.length === 0) return "No tasks 😶";
+    if (list.length === 0) return "No tasks ";
 
     let text = "";
     list.forEach(t => {
-      text += t.id + ") " + t.title + " - " + (t.done ? "DONE ✅" : "PENDING ⏳") + "\n";
+      text += t.id + ") " + t.title + " - " + (t.done ? "DONE " : "PENDING ") + "\n";
     });
     return text;
   }
@@ -56,31 +56,31 @@ function app() {
       let title = prompt("Task title:");
       if (title && title.trim() !== "") {
         tm.add(title.trim());
-        alert("Added ✅\n\n" + tm.show("all"));
+        alert("Added \n\n" + tm.show("all"));
       } else {
-        alert("Empty title ❌");
+        alert("Empty title ");
       }
     }
 
     else if (c === "2") {
       let taskId = Number(prompt("Enter task id to delete:"));
       tm.del(taskId);
-      alert("After Delete 🗑️\n\n" + tm.show("all"));
+      alert("After Delete \n\n" + tm.show("all"));
     }
 
     else if (c === "3") {
       let taskId = Number(prompt("Enter task id to complete:"));
       tm.done(taskId);
-      alert("After Complete ✅\n\n" + tm.show("all"));
+      alert("After Complete \n\n" + tm.show("all"));
     }
 
-    else if (c === "4") alert("ALL TASKS 📋\n\n" + tm.show("all"));
-    else if (c === "5") alert("PENDING ⏳\n\n" + tm.show("pending"));
-    else if (c === "6") alert("COMPLETED ✅\n\n" + tm.show("completed"));
-    else alert("Wrong option ❌");
+    else if (c === "4") alert("ALL TASKS \n\n" + tm.show("all"));
+    else if (c === "5") alert("PENDING \n\n" + tm.show("pending"));
+    else if (c === "6") alert("COMPLETED \n\n" + tm.show("completed"));
+    else alert("Wrong option ");
   }
 
-  alert("Bye 👋");
+  alert("Bye ");
 }
 
 app();
